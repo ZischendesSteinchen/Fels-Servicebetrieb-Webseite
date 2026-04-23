@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Open Fels Website",
+			"type": "shell",
+			"command": "Start-Process",
+			"args": [
+				"\"$PWD\\website\\index.html\""
+			],
+			"isBackground": false
+		}
+	]
+}
